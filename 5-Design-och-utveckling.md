@@ -1,5 +1,5 @@
 # Design och utveckling
-Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, utvecklingsramverk och organisation, implementationsstruktur och driftanvisningar för produkten. En mer noggrann beskrivning finns i ett Design dokument, i en Utvecklingsplan och i ett Implementations- och driftdokument.
+Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, utvecklingsramverk och organisation, implementationsstruktur och driftanvisningar för produkten. (En mer noggrann beskrivning finns i ett Design dokument, i en Utvecklingsplan och i ett Implementations- och driftdokument.)??
 
 ## Utveckling av kod
 - Koden utvecklas i Java Script med ramverket React och npm
