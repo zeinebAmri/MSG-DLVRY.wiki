@@ -25,6 +25,9 @@ Implementation sker varje gång kod pushas till GitHub
 
 ## Driftanvisningar
 För att köra webbsidan lokalt krävt npm.
+
 Kör kommandon:
+
 npm install
+
 npm start
