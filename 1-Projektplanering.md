@@ -12,3 +12,7 @@ Den 27 mars inleds iteration 2.
 * Zeineb Amri: Kund- & kravansvarig
 * Cornelia Sundqvist: Testansvarig
 
+### Användningsfallsmodell (funktionella krav)
+![UseCaseModel](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Use%20case.png)
+ 
+
