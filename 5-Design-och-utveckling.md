@@ -21,5 +21,10 @@ Filerna har beroende enligt följande bild:
 ![filestructure](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/filestructure.png)
 
 ## Implementation i driftmiljö
+Implementation sker varje gång kod pushas till GitHub
 
 ## Driftanvisningar
+För att köra webbsidan lokalt krävt npm.
+Kör kommandon:
+npm install
+npm start
