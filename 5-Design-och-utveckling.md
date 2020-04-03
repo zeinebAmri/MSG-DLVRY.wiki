@@ -2,12 +2,12 @@
 Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, utvecklingsramverk och organisation, implementationsstruktur och driftanvisningar för produkten. En mer noggrann beskrivning finns i ett Design dokument, i en Utvecklingsplan och i ett Implementations- och driftdokument.
 
 ## Utveckling av kod
-- koden utvecklas i Java Script med ramverket React
-- koden kommenteras enligt javadoc kommentarer
-- namngivning av variabler och funktioner sker enligt CamelCase
-- namngivning av konstanter sker med stora bokstäver som skiljs med ett understreck
-- filer och filnamn namnges enligt...
-- test av kod och system enligt följande, [se Test](url)
+- Koden utvecklas i Java Script med ramverket React och npm
+- Koden kommenteras med vanliga kommentarer vid behov
+- Namngivning av variabler och funktioner sker enligt CamelCase
+- Namngivning av konstanter sker med stora bokstäver som skiljs med ett understreck
+- Filer och filnamn namnges enligt CamelCase eller med stor bokstav i början
+- Test av kod och system enligt följande, [se Test](url)
 - commit och push varje gång man avslutar sitt arbete för det passet, merge till master efter gemensamt beslut i projektgruppen.
 - utvecklingsordning av kod och "release"-plan
 
