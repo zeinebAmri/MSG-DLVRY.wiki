@@ -1,1 +1,8 @@
-Welcome to the MSG-DLVRY wiki!
+#Welcome to the MSG-DLVRY wiki!
+
+- **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget...) (_Projektledare_), [se länk](https://gits-15.sys.kth.se/inaric/II1302-04/wiki/1-Projektplanering)
+- **Vision** (_Kundansvarig_), [se länk](https://gits-15.sys.kth.se/inaric/II1302-04/wiki/2-Vision)
+- **Krav** (_Kundansvarig_), [se länk](https://gits-15.sys.kth.se/inaric/II1302-04/wiki/3-Krav)
+- **Arkitektur** (_Arkitekt_), [se länk](https://gits-15.sys.kth.se/inaric/II1302-04/wiki/4-Arkitektur)
+- **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), [se länk](https://gits-15.sys.kth.se/inaric/II1302-04/wiki/5-Design-och-utveckling)
+- **Test** (_Testansvarig_), [se länk](https://gits-15.sys.kth.se/inaric/II1302-04/wiki/6-Test)
