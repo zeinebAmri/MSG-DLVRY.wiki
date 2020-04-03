@@ -4,5 +4,5 @@
 - **Vision** (_Kundansvarig_), [se länk](https://github.com/Missmountainvalley/MSG-DLVRY/wiki/2-Vision)
 - **Krav** (_Kundansvarig_), [se länk](https://github.com/Missmountainvalley/MSG-DLVRY/wiki/3-Krav)
 - **Arkitektur** (_Arkitekt_), [se länk](https://github.com/Missmountainvalley/MSG-DLVRY/wiki/4-Arkitektur)
-- **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), [se länk]()
+- **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), [se länk](https://github.com/Missmountainvalley/MSG-DLVRY/wiki/5-Design-och-utveckling)
 - **Test** (_Testansvarig_), [se länk]()
