@@ -15,4 +15,7 @@ Vårt projekt går ut på att med hjälp av en applikation skicka ett meddelande
 
 ### Användningsfallsmodell (funktionella krav)
 ![UseCaseModel](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Use%20case.png)
+
+### Användningsfallsmodell (kod)
+![UseCaseCode](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/UC%20code.png)
  
