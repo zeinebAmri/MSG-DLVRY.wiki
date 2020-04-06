@@ -2,8 +2,8 @@
 I det här projektet utvecklas en webbapplikation som skickar meddelanden till en dörr-display. 
 
 ### Iterationsplanering
-För närvarande utförs iteration 1, uppstart av projekt.
-Den 27 mars inleds iteration 2.
+För närvarande utförs iteration 2, demo av produkt.
+Den 14 april inleds iteration 3.
 
 ### Projektroller
 * Amanda Heynes: Projektledare
