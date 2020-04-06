@@ -22,6 +22,4 @@ Vårt projekt går ut på att med hjälp av en applikation skicka ett meddelande
 ### Strukturdiagram
 ![Strukturdiagram](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Strukturdiagram.png)
 
-### Sekvensdiagram (applikation)
-![Sekvensdiagram](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Sekvensdiagram.jpeg)
- 
+
