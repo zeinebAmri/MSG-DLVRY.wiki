@@ -1,5 +1,5 @@
 ### Kort sammanfattning
-I det här projektet utvecklas en webbapplikation som skickar meddelanden till en dörr-display. För vidare information läs Projektdefinitionen. [länk](https://docs.google.com/document/d/1TYqIvOdOpQqo2pTbbxrjRpbY65W6NEKvTbPhw_47Lvk/edit?usp=sharing)
+I det här projektet utvecklas en webbapplikation som skickar meddelanden till en dörr-display. För vidare information läs Projektdefinitionen, [länk](https://docs.google.com/document/d/1TYqIvOdOpQqo2pTbbxrjRpbY65W6NEKvTbPhw_47Lvk/edit?usp=sharing)
 
 ### Iterationsplanering
 För närvarande utförs iteration 2, demo av produkt.
