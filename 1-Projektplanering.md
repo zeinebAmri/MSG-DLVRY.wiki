@@ -3,7 +3,7 @@ I det här projektet utvecklas en webbapplikation som skickar meddelanden till e
 
 ### Iterationsplanering
 För närvarande utförs iteration 2, demo av produkt.
-Den 14 april inleds iteration 3.
+Den 20 april inleds iteration 3.
 
 ### Projektroller
 * Amanda Heynes: Projektledare
