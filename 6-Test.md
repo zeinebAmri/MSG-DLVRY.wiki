@@ -1,2 +1,3 @@
 # Test
-Här kommer info om tester att finnas.
+Under iteration 2 har ett test utförts på arkitekturen med hjälp av ett sekvensdiagram.
+![Sekvensdiagram](https://github.com/zeinebAmri/MSG-DLVRY/blob/master/Wikimaterial/Sekvensdiagram.png)
