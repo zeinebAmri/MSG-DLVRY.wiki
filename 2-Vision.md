@@ -6,4 +6,4 @@ En mer noggrann beskrivning finns i ett Visions-dokument, [se länk](https://doc
 En kort version:
 
 _Önskar ett enkelt program som gör det möjligt för användaren att på distans kunna uppdatera en elektronisk kontorsskylt med den önskade informationen._
-_Det vore också bra om programmet kunde tillåta användaren bestämma visningsdurationen, dvs för hur länge meddelandet displayas och dessutom ge användaren möjligheten att uppdatera meddelandets innehål eller till och med ta bort det._
+_Det vore också bra om programmet kunde tillåta användaren bestämma visningsdurationen, dvs för hur länge meddelandet displayas och dessutom ge användaren möjligheten att uppdatera meddelandets innehåll eller till och med ta bort det._
