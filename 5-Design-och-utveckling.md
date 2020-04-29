@@ -11,7 +11,15 @@ Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, 
 - Commit och push sker varje gång man avslutar sitt arbete för det passet, merge till master efter gemensamt beslut i projektgruppen.
 
 ## Ansvarsområden för utvecklare
-Ansvarsområden tilldelas löpande i projektet.
+Ina och Amanda är ansvariga för funktionaliteten på webbapplikationen.
+
+Jasmine är ansvarig för utseende och användar vänlighet på webbapplikationen.
+
+Zeineb är ansvarig för IBM Cloud och IoT displayen.
+
+Cornelia är ansvarig för att skapa och implementera automatiska tester i koden.
+
+Nya ansvarsområden tilldelas löpande i projektet.
 
 ### Fil-beroenden
 Filerna har beroende enligt följande bild:
@@ -21,7 +29,7 @@ Filerna har beroende enligt följande bild:
 ![filestructure](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/filestructure.png)
 
 ## Implementation i driftmiljö
-Implementation sker varje gång kod pushas till GitHub. Webbsidan hostas av Google firebase och Google Cloud.
+Implementation sker varje gång kod pushas till GitHub. Webbsidan hostas av IBM Cloud med en databas på Google Firebase och en display på Watson IoT på IBM.
 
 ## Driftanvisningar
 För att köra webbsidan lokalt krävt npm.
@@ -32,4 +40,4 @@ npm install
 
 npm start
 
-Webbsidan ligger uppe på Google Firebase.[Länk](https://msg-dlb.firebaseapp.com/)
+Webbsidan ligger uppe på IBM Cloud.[Länk](https://simple-toolchain-20200323152203982.eu-gb.mybluemix.net/)
