@@ -15,4 +15,4 @@ Projektet har bestått utav fyra iterationer för utveckling av produkt samt en 
 ![UseCaseModel](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Use%20case.png)
  
 ### Arbetstavla 
-![Arbetstavla](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Workboard.jpeg)
+![Arbetstavla](https://github.com/zeinebAmri/MSG-DLVRY/blob/master/Wikimaterial/Workboard%20(1).png)
