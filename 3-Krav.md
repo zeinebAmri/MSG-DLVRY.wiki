@@ -1,11 +1,15 @@
 # Krav
 Här beskrivs systemkraven.
-En mer noggrann beskrivning finns i Krav dokumemntet, se länk.
-För dokumentation av krav s k "Use cases" (användningsfall) som är en del av UML-standard.
+## Användarkrav:
+De funktionella kraven för produkten som ska produceras är följande:
+*  Användaren kan ansluta till webbapplikationen och skriva önskat meddelande som ska visas på displayen.
+*  Användaren kan ändra meddelandetsinnehåll.
+*  Användaren kan välja mellan de redan befintliga / automatiska meddelandena på webbsidan.
+*  Användaren kan se texten på displayen.
 ### Användningsfallsmodell (funktionella krav)
 ![UseCaseModel](https://github.com/Missmountainvalley/MSG-DLVRY/blob/master/Wikimaterial/Use%20case.png)
 
 ### Icke-funktionella krav
-- Det är ok att köra programmet från i "textläge" (kommandoprompten/kommandoläge). Grafisk gränsnitt hehövs ej.
+* Meddelandet ska skickas och visas på displayen omedelbart / utan stora dröjningar.
+* Meddelandet ska komma fram som den angavs av användaren.
 
-### Beskrivning av användningsfall
