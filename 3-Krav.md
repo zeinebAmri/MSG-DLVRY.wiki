@@ -3,7 +3,7 @@ Här beskrivs systemkraven.
 ## Användarkrav:
 De funktionella kraven för produkten som ska produceras är följande:
 *  Användaren kan ansluta till webbapplikationen och skriva önskat meddelande som ska visas på displayen.
-*  Användaren kan ändra meddelandetsinnehåll.
+*  Användaren kan ändra meddelandets innehåll.
 *  Användaren kan välja mellan de redan befintliga / automatiska meddelandena på webbsidan.
 *  Användaren kan se texten på displayen.
 ### Användningsfallsmodell (funktionella krav)
